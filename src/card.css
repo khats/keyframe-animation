@@ -1,0 +1,19 @@
+@value fade from "./keyframes.css";
+
+.imported {
+    animation: fade 1s infinite;
+}
+
+.local {
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}

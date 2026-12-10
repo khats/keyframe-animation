@@ -1,0 +1,29 @@
+@keyframes keyframes\.css__fade {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+
+.card\.css__imported {
+    animation: keyframes.css__fade 1s infinite;
+}
+
+.card\.css__local {
+    animation: card\.css__pulse 1s infinite;
+}
+
+@keyframes card\.css__pulse {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+

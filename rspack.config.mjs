@@ -36,9 +36,15 @@ const config = {
       },
       {
         test: /\.css$/,
-        type: "css/auto",
+        type: "css/module",
       },
     ],
+    generator: {
+      "css/module": {
+        // any name that needs CSS escaping; [base] adds the file extension dot
+        localIdentName: "[base]__[local]",
+      },
+    },
   },
   ...(isRunningWebpack
     ? {
